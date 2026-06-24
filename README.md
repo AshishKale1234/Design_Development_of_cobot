@@ -8,20 +8,20 @@ Capstone project, B.Tech Mechanical Engineering with Robotics and Automation, De
 
 ## Demo
 
-https://github.com/AshishKale1234/design-development-cobot/raw/main/media/demo.mp4
+https://www.dropbox.com/scl/fi/unizqoi1108wzchy9idsu/VID-20241118-WA0003.mp4?rlkey=63t9h2y4n7t5omo26v4kyzb3l&st=sz6b9kqs&dl=0
 
 If the player above does not load, download the clip directly: [media/demo.mp4](media/demo.mp4).
 
 ## Project Report
 
-Full report covering design, hardware, software, and testing: [Project Report (DOCX)](docs/cobot-report.docx).
+Full report covering design, hardware, software, and testing: [Project Report (PDF)](docs/cobot-report.pdf).
 
 ## Team
 
+* Ashish P. Kale
 * Dhruv N. Karnik
 * Atharva K. Kulkarni
 * Yash S. Agnihotri
-* Ashish P. Kale
 
 Guide: Prof. Gautam J. Narwade, Department of Mechanical Engineering, MIT-WPU.
 
